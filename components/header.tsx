@@ -23,11 +23,11 @@ export default function Header({ onMenuClick }: HeaderProps) {
       <div className="max-w-[1140px] h-full mx-auto px-4 sm:px-6 flex flex-row items-center justify-between gap-4">
         <div className="flex items-center gap-3">
           <Link href="/">
-            {/* SVG: servido direto, sem passar pelo otimizador do next/image. */}
+            {/* Servido direto, sem passar pelo otimizador do next/image. */}
             <img
-              src="/home/logo-header.svg"
-              width={277}
-              height={58}
+              src="/home/logo-header.png"
+              width={300}
+              height={78}
               alt="GREENEW group"
               className="h-[34px] w-auto sm:h-[44px]"
             />

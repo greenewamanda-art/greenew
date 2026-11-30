@@ -59,10 +59,12 @@ export default function Footer() {
       <div className="design-canvas w-full">
         <footer className="relative flex flex-col gap-8 bg-brand-cream px-6 py-12 sm:px-10 lg:block lg:h-[calc(470*var(--u))] lg:px-0 lg:py-0 items-center">
           <Link href="/" className="block w-fit">
+            {/* Altura do layout com largura automatica: a logo e 300x78, entao fixar
+                a caixa do SVG antigo (276x57.9) a deixaria achatada. */}
             <img
-              src="/home/logo-footer.svg"
+              src="/home/logo-header.png"
               alt="Greenew"
-              className="w-[276px] lg:absolute lg:left-[calc(109*var(--u))] lg:top-[calc(105.6*var(--u))] lg:h-[calc(57.904*var(--u))] lg:w-[calc(276*var(--u))]"
+              className="h-[58px] w-auto lg:absolute lg:left-[calc(109*var(--u))] lg:top-[calc(105.6*var(--u))] lg:h-[calc(57.904*var(--u))] lg:w-auto"
             />
           </Link>
 

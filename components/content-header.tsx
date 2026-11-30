@@ -54,9 +54,9 @@ function DesktopHeader({ scrolled }: { scrolled: boolean }) {
         className="absolute left-[calc(42*var(--u))] top-[calc(43*var(--u))] block"
       >
         <img
-          src="/home/logo-header.svg"
+          src="/home/logo-header.png"
           alt="Greenew"
-          className="h-[calc(58.114*var(--u))] w-[calc(277*var(--u))]"
+          className="h-[calc(58.114*var(--u))] w-auto"
         />
       </Link>
 
