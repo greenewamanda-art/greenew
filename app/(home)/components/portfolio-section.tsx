@@ -1,12 +1,13 @@
-import Link from "next/link";
-
 import { TextAnimate } from "@/components/magicui/text-animate";
 
 import { portfolioItems } from "../content";
 import DecorImage from "./decor-image";
 
 const cardClass =
-  "flex h-[88px] items-center justify-center border-[2px] border-white px-3 text-center transition-colors hover:bg-white/10 sm:h-[110px] sm:border-[3px] sm:px-4 lg:h-[calc(150*var(--u))]";
+  "flex h-[88px] items-center justify-center border-[2px] border-white px-3 text-center sm:h-[110px] sm:border-[3px] sm:px-4 lg:h-[calc(150*var(--u))]";
+
+/* Só os cards com destino ganham resposta ao hover. */
+const cardLinkClass = "transition-colors hover:bg-white/10";
 
 const cardLabelClass =
   "font-avant font-medium text-white text-[18px] sm:text-[22px] lg:text-[calc(25*var(--u))] lg:leading-[calc(46*var(--u))]";
@@ -33,8 +34,8 @@ export default function PortfolioSection() {
       </TextAnimate>
 
       <div className="relative z-10 mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:absolute lg:left-[calc(215*var(--u))] lg:top-[calc(430*var(--u))] lg:mt-0 lg:w-[calc(1490*var(--u))] lg:grid-cols-3 lg:gap-x-[calc(130*var(--u))] lg:gap-y-[calc(90*var(--u))]">
-        {portfolioItems.map((item) => (
-          <Link key={item.id} href={item.href} className={cardClass}>
+        {portfolioItems.map((item) => {
+          const label = (
             <TextAnimate
               as="span"
               animation="fadeIn"
@@ -44,8 +45,31 @@ export default function PortfolioSection() {
             >
               {item.label}
             </TextAnimate>
-          </Link>
-        ))}
+          );
+
+          /* Card sem destino (VÍDEOS) fica estático, sem área clicável. */
+          if (!item.href) {
+            return (
+              <div key={item.id} className={cardClass}>
+                {label}
+              </div>
+            );
+          }
+
+          /* Os PDFs são arquivos estáticos, não rotas: com `next/link` o
+             prefetch baixaria vários MB só de o card entrar na viewport. */
+          return (
+            <a
+              key={item.id}
+              href={item.href}
+              target="_blank"
+              rel="noreferrer"
+              className={`${cardClass} ${cardLinkClass}`}
+            >
+              {label}
+            </a>
+          );
+        })}
       </div>
     </section>
   );
