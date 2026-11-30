@@ -205,6 +205,17 @@
   --u: calc(100cqw / 1920);
 }
 
+/*
+ * Sidebar (menu mobile) canvas.
+ * O artboard do menu no Figma tem 768px de largura. Mesma ideia da
+ * `.design-canvas`, com outro artboard: `--u` e "um pixel de design" e encolhe
+ * junto com a gaveta, entao o espacamento do menu fica fiel em qualquer largura.
+ */
+.sidebar-canvas {
+  container-type: inline-size;
+  --u: calc(100cqw / 768);
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;
