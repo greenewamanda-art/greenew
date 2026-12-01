@@ -10,7 +10,8 @@ export const metadata: Metadata = {
   title: "Greenew - Agencia de propaganda 360°",
   description: "A Greenew é uma agência de propaganda 360º capaz de atender diversas demandas de marketing. Conta com equipe criativa",
   icons: {
-    icon: "/icon.jpg",
+    icon: "/favicon.png",
+    apple: "/favicon.png",
   },
   openGraph: {
     title: "Greenew",
