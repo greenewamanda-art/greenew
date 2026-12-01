@@ -2,12 +2,15 @@ import { TextAnimate } from "@/components/magicui/text-animate";
 
 import { portfolioItems } from "../content";
 import DecorImage from "./decor-image";
+import VideoCard from "./video-card";
 
 const cardClass =
   "flex h-[88px] items-center justify-center border-[2px] border-white px-3 text-center sm:h-[110px] sm:border-[3px] sm:px-4 lg:h-[calc(150*var(--u))]";
 
-/* Só os cards com destino ganham resposta ao hover. */
-const cardLinkClass = "transition-colors hover:bg-white/10";
+/* Só os cards clicáveis ganham resposta ao hover. O `cursor-pointer` existe
+   por causa do card de vídeo: ele é um `<button>`, e botão não recebe o cursor
+   de mão que o navegador dá de graça para `<a href>`. */
+const cardLinkClass = "cursor-pointer transition-colors hover:bg-white/10";
 
 const cardLabelClass =
   "font-avant font-medium text-white text-[18px] sm:text-[22px] lg:text-[calc(25*var(--u))] lg:leading-[calc(46*var(--u))]";
@@ -47,7 +50,17 @@ export default function PortfolioSection() {
             </TextAnimate>
           );
 
-          /* Card sem destino (VÍDEOS) fica estático, sem área clicável. */
+          /* VÍDEOS não aponta para um arquivo: abre o player num modal.
+             Como passou a ser clicável, ganha o mesmo hover dos PDFs. */
+          if (item.video) {
+            return (
+              <VideoCard key={item.id} className={`${cardClass} ${cardLinkClass}`}>
+                {label}
+              </VideoCard>
+            );
+          }
+
+          /* Card sem destino nenhum fica estático, sem área clicável. */
           if (!item.href) {
             return (
               <div key={item.id} className={cardClass}>
