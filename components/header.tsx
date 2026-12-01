@@ -23,13 +23,16 @@ export default function Header({ onMenuClick }: HeaderProps) {
       <div className="max-w-[1140px] h-full mx-auto px-4 sm:px-6 flex flex-row items-center justify-between gap-4">
         <div className="flex items-center gap-3">
           <Link href="/">
-            {/* Servido direto, sem passar pelo otimizador do next/image. */}
+            {/* Servido direto, sem passar pelo otimizador do next/image.
+                A logo é larga (300x78): o `max-w` em vw faz ela encolher
+                sozinha em telas estreitas em vez de empurrar os ícones e o
+                botão Menu para fora da linha. */}
             <img
               src="/home/logo-header.png"
               width={300}
               height={78}
               alt="GREENEW group"
-              className="h-[34px] w-auto sm:h-[44px]"
+              className="h-[48px] w-auto max-w-[42vw] object-contain object-left sm:h-[62px] sm:max-w-none"
             />
           </Link>
         </div>

@@ -64,7 +64,7 @@ export default function Footer() {
             <img
               src="/home/logo-header.png"
               alt="Greenew"
-              className="h-[58px] w-auto lg:absolute lg:left-[calc(109*var(--u))] lg:top-[calc(105.6*var(--u))] lg:h-[calc(57.904*var(--u))] lg:w-auto"
+              className="h-[76px] w-auto lg:absolute lg:left-[calc(109*var(--u))] lg:top-[calc(96*var(--u))] lg:h-[calc(80*var(--u))] lg:w-auto"
             />
           </Link>
 

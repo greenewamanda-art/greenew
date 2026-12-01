@@ -51,12 +51,15 @@ function DesktopHeader({ scrolled }: { scrolled: boolean }) {
     >
       <Link
         href="/"
-        className="absolute left-[calc(42*var(--u))] top-[calc(43*var(--u))] block"
+        className="absolute left-[calc(42*var(--u))] top-[calc(27*var(--u))] block"
       >
+        {/* Bem maior que o Figma (58 -> 82), com o topo subido junto para o
+            centro óptico seguir no meio dos 135 do header. Na largura isso dá
+            ~315, e a nav só começa em 386 — ainda sobra folga. */}
         <img
           src="/home/logo-header.png"
           alt="Greenew"
-          className="h-[calc(58.114*var(--u))] w-auto"
+          className="h-[calc(82*var(--u))] w-auto"
         />
       </Link>
 

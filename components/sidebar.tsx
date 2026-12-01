@@ -82,14 +82,15 @@ export default function Sidebar({ isOpen, onClose }: SidebarProps) {
 
         <div className="h-full overflow-y-auto">
           <div className="relative w-full pb-[calc(121*var(--u))] text-white">
-            {/* Logo: direita 62, topo 48, 205x216. */}
+            {/* Logo: direita 62, topo 48. Largura um pouco acima do Figma
+                (205 -> 235); ainda sobra folga até o texto do menu. */}
             <Image
               src="/home/logo-sidebar.png"
               alt="Greenew"
               width={300}
               height={316}
               priority
-              className="pointer-events-none absolute right-[calc(62*var(--u))] top-[calc(48*var(--u))] h-auto w-[calc(205*var(--u))] select-none"
+              className="pointer-events-none absolute right-[calc(62*var(--u))] top-[calc(48*var(--u))] h-auto w-[calc(235*var(--u))] select-none"
             />
 
             {/* Redes sociais: topo 82, esquerda 62, ícones de 55 com 25.3 de gap. */}
