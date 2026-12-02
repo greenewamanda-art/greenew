@@ -7,6 +7,7 @@ import ContentHeader from "@/components/content-header"
 import Script from "next/script"
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://greenew.com.br"),
   title: "Greenew - Agencia de propaganda 360°",
   description: "A Greenew é uma agência de propaganda 360º capaz de atender diversas demandas de marketing. Conta com equipe criativa",
   icons: {
