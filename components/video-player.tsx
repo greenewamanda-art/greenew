@@ -15,7 +15,7 @@ const DESKTOP_QUERY = "(min-width: 1024px)";
 
    Os dois ficam no Vercel Blob em vez de `public/`: juntos passam de 500 MB, e
    o de desktop sozinho já estoura o limite de 100 MB por arquivo do GitHub. */
-const BLOB = "https://pqflmmhk7l3eotzy.public.blob.vercel-storage.com";
+const BLOB = "https://rt9eizvmyuu7p84y.public.blob.vercel-storage.com/videos";
 
 const SOURCES = {
   desktop: { src: `${BLOB}/desk.mp4`, aspect: "16 / 9", ratio: 16 / 9 },
