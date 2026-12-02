@@ -1,6 +1,5 @@
 import type React from "react"
 import "./globals.css"
-import Cursor from "@/components/cursor"
 import { Toaster } from "@/components/ui/sonner"
 import { Metadata } from "next"
 import ContentHeader from "@/components/content-header"
@@ -86,7 +85,6 @@ export default function RootLayout({
       </head>
       <body>
         <ContentHeader />
-        <Cursor />
         {children}
         <Toaster richColors position="top-center" />
       </body>

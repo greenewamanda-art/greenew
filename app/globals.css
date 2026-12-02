@@ -225,7 +225,6 @@
     @apply bg-background text-foreground;
     font-family: var(--font-avant-garde);
     font-weight: 500;
-    /* cursor: none; */
   }
 }
 
