@@ -115,7 +115,7 @@ export const clientLogoIds = Array.from({ length: 29 }, (_, i) => i + 16);
 const portfolioEntries: { lines: string[]; href?: string; video?: boolean }[] = [
   { lines: ["CASES DE", "SUCESSO"], href: "/portfolio/cases-sucesso.pdf" },
   { lines: ["EVENTOS", "& STANDS"], href: "/portfolio/stands-e-eventos.pdf" },
-  { lines: ["VÍDEOS"], video: true },
+  { lines: ["VÍDEO"], video: true },
   { lines: ["REDES", "SOCIAIS"], href: "/portfolio/redes-sociais.pdf" },
   { lines: ["SITES", "& VA's"], href: "/portfolio/sites-evas.pdf" },
   { lines: ["AÇÕES", "AWARENESS"], href: "/portfolio/awareness.pdf" },
