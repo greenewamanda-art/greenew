@@ -59,12 +59,16 @@ export default function Footer() {
       <div className="design-canvas w-full">
         <footer className="relative flex flex-col gap-8 bg-brand-cream px-6 py-12 sm:px-10 lg:block lg:h-[calc(470*var(--u))] lg:px-0 lg:py-0 items-center">
           <Link href="/" className="block w-fit">
-            {/* Altura do layout com largura automatica: a logo e 300x78, entao fixar
-                a caixa do SVG antigo (276x57.9) a deixaria achatada. */}
+            {/* No desktop a logo e a linha de texto comecam na mesma margem
+                (109), entao a largura e o que manda: 386 deixa a borda direita
+                da logo alinhada com o fim da palavra "SITE" logo abaixo. A
+                altura sai da proporcao da imagem (500x130). No mobile o texto
+                centraliza e esse alinhamento perde o sentido, entao ali a logo
+                continua sendo dimensionada pela altura. */}
             <img
-              src="/home/logo-header.png"
+              src="/home/logo-footer.png"
               alt="Greenew"
-              className="h-[76px] w-auto lg:absolute lg:left-[calc(109*var(--u))] lg:top-[calc(96*var(--u))] lg:h-[calc(80*var(--u))] lg:w-auto"
+              className="h-[76px] w-auto lg:absolute lg:left-[calc(109*var(--u))] lg:top-[calc(96*var(--u))] lg:h-auto lg:w-[calc(386*var(--u))]"
             />
           </Link>
 
